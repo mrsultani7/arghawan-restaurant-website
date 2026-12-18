@@ -614,3 +614,103 @@ section {
     color: white;
 }
 
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .hero-banner {
+        border-radius: 20px;
+        margin-bottom: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 10px;
+    }
+
+    nav::before,
+    nav::after {
+        display: none;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    #traditional_food article,
+    #drinks article {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 12px;
+    }
+
+    #traditional_food article .food_info,
+    #drinks article .drink_info {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #traditional_food article .food_image,
+    #drinks article .drink_image {
+        width: 100%;
+        text-align: center;
+    }
+
+    #traditional_food article .food_image img,
+    #drinks article .drink_image img {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    #order_form .personal-grid {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+
+    #order_form .order-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    #order_form input[type="text"],
+    #order_form input[type="number"],
+    #order_form input[type="tel"],
+    #order_form input[type="date"] {
+        width: 100%;
+    }
+
+    #order_form .food-options,
+    #order_form .side-options,
+    #order_form .order-options {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #order_steps ol {
+        flex-direction: column;
+    }
+
+    #order_steps li {
+        width: 100%;
+    }
+
+    #argawan_footer .footer-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    #argawan_footer .footer-column {
+        width: 100%;
+    }
+}
+
