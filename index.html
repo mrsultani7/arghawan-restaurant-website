@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رستوران ارغوان</title>
+    <link rel="stylesheet" href="style.min.css">
+</head>
+
+<body>
+
+<header id="home_page">
+    <img src="image/Screenshot 2026-.jpg"
+         alt="سربرگ رستوران ارغوان"
+         class="hero-banner">
+</header>
+
+<nav>
+    <a href="#home_page">صفحه اصلی</a>
+    <a href="#menu">منو</a>
+    <a href="#drinks">نوشیدنی ها</a>
+    <a href="#traditional_food">غذای سنتی</a>
+</nav>
+
+<main>
+
+
+<section id="traditional_food">
+    <h2>غذای سنتی</h2>
+
+    <article>
+        <div class="food_info">
+            <h3>قابلی</h3>
+            <p>قابلی یکی از غذا های خیلی خوشمزه افغانستان است که ترکیبات آن گوشت گوسفند، زردک، کشمش و برنج است.</p>
+        </div>
+        <div class="food_image">
+            <img src="image/qabely.jpg" alt="عکس قابلی">
+        </div>
+    </article>
+
+    <article>
+        <div class="food_info">
+            <h3>کباب</h3>
+            <p>کباب یکی از غذا های خیلی خوشمزه افغانستان است که انواع و اقسام گوناگون دارد.</p>
+        </div>
+        <div class="food_image">
+            <img src="image/kabab.jpg" alt="عکس کباب">
+        </div>
+    </article>
+
+    <article>
+        <div class="food_info">
+            <h3>منتو</h3>
+            <p>منتو یکی از غذا های خیلی خوشمزه افغانستان است که از زیر شاخه های آشک و بولانی است.</p>
+        </div>
+        <div class="food_image">
+            <img src="image/mantu.jpg" alt="عکس منتو">
+        </div>
+    </article>
+</section>
+
+
+<section id="drinks">
+    <h2>نوشیدنی ها</h2>
+
+    <article>
+        <div class="drink_info">
+            <h3>نوشیدنی های گرم</h3>
+            <p>نوشیدنی های گرم در بین مردم افغانستان خیلی طرفدار دارد، مخصوصاً چای که افغان ها دوست و دشمن خود را با آن پذیرایی می کنند. نوشیدنی های گرم شامل انواع ذیل می باشند:</p>
+
+            <ul>
+                <li>چای سبز</li>
+                <li>چای سیاه</li>
+                <li>قهوه تلخ</li>
+                <li>شیر</li>
+            </ul>
+        </div>
+
+        <div class="drink_image">
+            <img src="image/hot drink.jpg" alt="عکس نوشیدنی گرم">
+        </div>
+    </article>
+
+    <article>
+        <div class="drink_info">
+            <h3>نوشیدنی های سرد</h3>
+            <p>نوشیدنی های سرد در بین مردم افغانستان و جهان خیلی طرفدار دارد. مخصوصاً دوغ در فصل تابستان مصرف بسیار بالایی دارد که شامل انواع ذیل اند:</p>
+
+            <ul>
+                <li>دوغ</li>
+                <li>نوشابه</li>
+                <li>دلستر</li>
+                <li>آب معدنی</li>
+            </ul>
+        </div>
+
+        <div class="drink_image">
+            <img src="image/cold drink.jpg" alt="عکس نوشیدنی سرد">
+        </div>
+    </article>
+</section>
+
+
+<section id="order_steps">
+<fieldset style="border: 3px solid #713b67 !important; background-color: #fff8e7 !important; padding: 2px 15px">
+       <legend><span>مراحل سفارش غذا</span></legend>
+        <ol>
+            <li>انتخاب غذا</li>
+            <li>ثبت سفارش</li>
+            <li>آماده‌سازی غذا</li>
+            <li>سرو</li>
+        </ol>
+    </fieldset>
+</section>
+
+<section id="menu">
+
+    <fieldset class="menu-field">
+        <legend>جدول قیمت</legend>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>غذا</th>
+                    <th>قیمت هر پرس</th>
+                    <th>تعداد</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>کباب</td>
+                    <td>320</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>قابلی</td>
+                    <td>280</td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>منتو</td>
+                    <td>230</td>
+                    <td>4</td>
+                </tr>
+            </tbody>
+
+           <tfoot>
+    <tr>
+        <td>قیمت کل</td>
+        <td>3000 افغانی</td>
+        <td></td>
+    </tr>
+</tfoot>
+        </table>
+
+    </fieldset>
+
+</section>
+
+
+<form id="order_form">
+
+  <div class="form-header">
+    <h2 class="form-title">
+
+        <svg class="flower-icon" width="65" height="30"
+             viewBox="0 0 65 30" fill="none">
+            <path d="M2 25 Q15 5 30 15 T63 5"
+                  stroke="#d8b5d2" stroke-width="2" fill="none"/>
+            <path d="M12 17 Q5 8 13 5 Q20 8 12 17
+                     M28 14 Q23 4 32 3 Q38 9 28 14
+                     M45 10 Q43 1 52 2 Q57 9 45 10"
+                  stroke="#d8b5d2" stroke-width="1.5" fill="none"/>
+        </svg>
+
+        <span>فرم سفارش غذا</span>
+
+        <svg class="flower-icon" width="65" height="30"
+             viewBox="0 0 65 30" fill="none">
+            <path d="M2 25 Q15 5 30 15 T63 5"
+                  stroke="#d8b5d2" stroke-width="2" fill="none"/>
+            <path d="M12 17 Q5 8 13 5 Q20 8 12 17
+                     M28 14 Q23 4 32 3 Q38 9 28 14
+                     M45 10 Q43 1 52 2 Q57 9 45 10"
+                  stroke="#d8b5d2" stroke-width="1.5" fill="none"/>
+        </svg>
+
+    </h2>
+
+    <p>با انتخاب غذای مورد علاقه‌تان، لحظات خوشی را در کنار ما تجربه کنید.</p>
+</div>
+
+    <fieldset>
+        <legend>مشخصات فردی</legend>
+
+        <div class="personal-grid">
+
+            <div>
+                <label for="customer_name">نام و نام خانوادگی:</label>
+                <input type="text"
+                       id="customer_name"
+                       name="customer_name"
+                       placeholder="نام کامل خود را وارد کنید"
+                       required>
+            </div>
+
+            <div>
+                <label for="customer_number">شماره تماس:</label>
+                <input type="tel"
+                       id="customer_number"
+                       name="customer_number"
+                       placeholder="شماره تماس خود را وارد کنید"
+                       required>
+            </div>
+
+            <div>
+                <label for="customer_address">آدرس مشتری:</label>
+                <input type="text"
+                       id="customer_address"
+                       name="customer_address"
+                       placeholder="آدرس کامل خود را وارد کنید"
+                       required>
+            </div>
+
+            <div>
+                <label for="date_order">تاریخ سفارش:</label>
+                <input type="date"
+                       id="date_order"
+                       name="date_order"
+                       required>
+            </div>
+
+        </div>
+    </fieldset>
+
+
+    <div class="order-row">
+
+        <fieldset>
+            <legend>غذای اصلی</legend>
+
+            <div class="food-options">
+
+                <div class="food-choice">
+                    <label for="food_qabely">قابلی</label>
+                    <input type="radio" name="food" id="food_qabely" value="qabely" required>
+                </div>
+
+                <div class="food-choice">
+                    <label for="food_kabab">کباب</label>
+                    <input type="radio" name="food" id="food_kabab" value="kabab">
+                </div>
+
+                <div class="food-choice">
+                    <label for="food_mantu">منتو</label>
+                    <input type="radio" name="food" id="food_mantu" value="mantu">
+                </div>
+
+            </div>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>تعداد سفارش</legend>
+            <input type="number"
+                   id="order_quantity"
+                   name="order_quantity"
+                   min="1"
+                   aria-label="تعداد سفارش"
+                   required>
+        </fieldset>
+
+    </div>
+
+
+    <fieldset class="order-type">
+        <legend>نوع سفارش</legend>
+
+        <div class="order-options">
+
+            <div class="order-choice">
+                <label for="order_online">آنلاین</label>
+                <input type="radio" name="order_type" id="order_online" value="online" required>
+            </div>
+
+            <div class="order-choice">
+                <label for="order_physical">حضوری</label>
+                <input type="radio" name="order_type" id="order_physical" value="physical">
+            </div>
+
+            <div class="order-choice">
+                <label for="order_phoncall">تماس تلفنی</label>
+                <input type="radio" name="order_type" id="order_phoncall" value="phonecall">
+            </div>
+
+        </div>
+    </fieldset>
+
+
+    <fieldset>
+        <legend>سفارشات جانبی</legend>
+
+        <div class="side-options">
+
+            <div class="side-choice">
+                <label for="side_salad">سالاد</label>
+                <input type="checkbox" id="side_salad" name="side_items" value="salad">
+            </div>
+
+            <div class="side-choice">
+                <label for="side_yogurt">ماست</label>
+                <input type="checkbox" id="side_yogurt" name="side_items" value="yogurt">
+            </div>
+
+            <div class="side-choice">
+                <label for="side_pickle">ترشی</label>
+                <input type="checkbox" id="side_pickle" name="side_items" value="pickle">
+            </div>
+
+            <div class="side-choice">
+                <label for="side_cocacola">نوشابه</label>
+                <input type="checkbox" id="side_cocacola" name="side_items" value="cocacola">
+            </div>
+
+        </div>
+    </fieldset>
+
+
+    <fieldset class="drink-field">
+        <legend>نوشیدنی ها</legend>
+
+        <select id="drink" name="drink" required>
+            <option value="" disabled selected>انتخاب کنید</option>
+            <option value="green_tea">چای سبز</option>
+            <option value="black_tea">چای سیاه</option>
+            <option value="doogh">دوغ</option>
+            <option value="soda">نوشابه</option>
+        </select>
+    </fieldset>
+
+
+    <fieldset class="description-field">
+        <legend>توضیحات</legend>
+
+        <textarea id="description" name="description">لطفاً غذا کمی تند باشد و نوشیدنی همراه غذا ارسال شود</textarea>
+    </fieldset>
+
+
+    <button type="submit">
+        ثبت سفارش
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
+            <path d="M21.5 2.5L2.8 10.2c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.7.4.8.9.8.4 0 .6-.2.9-.5l2.6-2.5 5.4 4c1 .6 1.7.3 1.9-.9L23 4c.3-1.5-.5-2.1-1.5-1.5zM9.1 12.8l9.5-6c.5-.3 1-.1.6.2l-7.8 7.1-.3 3.3-2-4.6z"/>
+        </svg>
+    </button>
+
+</form>
+
+
+</main>
+
+<footer id="argawan_footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h2>رستوران ارغوان</h2>
+            <p>مکانی آرام و دلنشین برای دورهمی‌های به‌یادماندنی</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>تماس با ما</h3>
+            <a href="https://www.youtube.com/@Mrsultani07" target="_blank">کانال یوتیوب ما</a>
+            <a href="https://t.me/Sultanifreelancing" target="_blank">کانال تلگرام ما</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>ارتباط مستقیم</h3>
+            <p>WhatsApp: +93 798956811</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 رستوران ارغوان | تمامی حقوق محفوظ است.</p>
+    </div>
+
+</footer>
+</body>
+</html>

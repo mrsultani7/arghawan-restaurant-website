@@ -1,0 +1,616 @@
+* {
+   box-sizing: border-box;
+}
+
+body {
+  background-color: #fff8e7;
+  color: #3e2723;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.8;
+  font-weight: bold;
+}
+
+
+.hero-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); 
+}
+
+
+
+
+nav {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: #713b67;
+    padding: 15px 20px;
+    border: 2px solid #d6b98c;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(62, 39, 35, 0.35);
+    position: relative;
+}
+nav::before {
+    content: "👨‍🍳";
+    font-size: 28px;
+    margin-left: auto;
+}
+
+nav::after {
+    content: "👨‍🍳";
+    font-size: 28px;
+    margin-right: auto;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdf80;
+    border-color: #ffdf80;
+    background-color: rgba(255, 223, 128, 0.12);
+    box-shadow: 0 0 10px rgba(255, 223, 128, 0.35);
+}
+
+h1, h2, h3 {
+   color: #713b67;
+   font-size: 26px;
+   font-weight: bold;
+   font-family: Arial, sans-serif;
+}
+#traditional_food > h2,
+#drinks > h2 {
+    background-color: #713b67;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+h3 {
+  color: #8b5e83;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+#traditional_food article p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #4e342e;
+    font-weight: bold;
+}
+section {
+  margin-bottom: 35px;
+}
+
+#traditional_food article {
+    display: flex;
+    flex-direction: row;
+    direction: rtl;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 25px;
+    background-color: #fff8e7;
+    border: 2px solid #713b67;
+    border-radius: 15px;
+    padding: 8px;
+    position: relative;
+}
+
+#traditional_food article .food_info {
+  flex: 1;
+  text-align: right;
+}
+
+#traditional_food article .food_image {
+  flex-shrink: 0;
+}
+#traditional_food article .food_image img {
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(62, 39, 35, 0.3);
+}
+
+#drinks article {
+    display: flex;
+    flex-direction: row;
+    direction: rtl;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    background-color: #fff8e7;
+    border: 2px solid #713b67;
+    border-radius: 15px;
+    padding: 12px 15px;
+    position: relative;
+    width: 100%;
+}
+#drinks article .drink_info {
+    flex: 1;
+    min-width: 0;
+    text-align: right;
+}
+
+
+
+#drinks article .drink_image {
+    flex-shrink: 0;
+}
+#drinks article .drink_image img {
+    display: block;
+    width: 200px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(62, 39, 35, 0.3);
+}
+
+
+#drinks article .drink_info p {
+    line-height: 1.8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#drinks article .drink_info ul {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 35px;
+    row-gap: 8px;
+    justify-content: start;
+    padding-right: 20px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+#order_form {
+   background-color: #fff8e7;
+   border: 2px solid #713b67;
+   border-radius: 15px;
+   padding: 10px;
+   margin-top: 10px;
+}
+
+#order_form fieldset {
+   border: 1px solid #713b67;
+   border-radius: 10px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.20);
+   padding: 12px;
+   margin-bottom: 15px;
+}
+
+#order_form legend {
+    background-color: #713b67;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 15px;
+    border-radius: 8px;
+}
+
+#order_form label {
+  font-weight: bold;
+}
+
+#order_form input[type="text"],
+#order_form input[type="number"],
+#order_form input[type="tel"] {
+   width: 250px;
+   padding: 6px;
+   border: 1px solid #b99ab3;
+   border-radius: 7px;
+}
+
+#order_form input[name="order_quantity"] {
+    width: 100%;
+}
+
+
+#order_form input[type="date"] {
+  border-radius: 7px;
+  width: 120px;
+}
+
+
+
+#order_form input[type="radio"],
+#order_form input[type="checkbox"] {
+    accent-color: #713b67;
+    margin-right: 5px;
+    margin-left: 15px;
+}
+
+#order_form fieldset label {
+   margin-left: 5px;
+}
+#order_form input[type="text"],
+#order_form input[type="tel"],
+#order_form input[type="date"],
+#order_form input[type="number"] {
+    box-shadow: 0 3px 8px rgba(62, 39, 35, 0.2);
+}
+
+#order_form input[type="number"] {
+    padding: 4px;
+}
+#order_form .personal-grid > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+#order_form .personal-grid input {
+    width: 100%;
+    height: 40px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-align: right;
+}
+
+#order_form .personal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 95px;
+    row-gap: 20px;
+    direction: rtl;
+}
+
+#order_form .order-row {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+}
+
+#order_form .order-row fieldset {
+  flex: 1;
+  min-width: 0;
+}
+#order_form .order-type {
+  display: flex;
+  align-items: center;
+   gap: 12px;
+}
+#order_form .food-options {
+   display: flex;
+   width: 100%;
+   align-items: center;
+  
+} 
+
+#order_form .food-choice {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+#order_form .side-options {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+#order_form .side-choice {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+ #order_form .order-options {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+#order_form .order-choice {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+#order_form h2 {
+  background-color:#713b67;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#order_form .form-header {
+  background-color: #713b67;
+  color: white;
+  text-align: center;
+  padding: 0 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+#order_form .form-header h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+     margin: 0 0 -5px;
+}
+
+
+#order_form .form-header p {
+    font-size: 16px;
+    margin: 0;
+}
+
+#order_form .drink-field select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #b99ab3;
+  border-radius: 7px;
+  background-color: white;
+  color: #3e2723;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+}
+#order_form .drink-field select option:hover {
+    background-color: #713b67;
+    color: white;
+}
+
+#order_form .drink-field select:hover {
+   color: #713b67;
+   border-color: #713b67;
+  
+}
+#order_form .drink-field select option {
+    font-weight: bold;
+}
+
+#order_form textarea {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #b99ab3;
+    border-radius: 7px;
+    background-color: white;
+    color: #3e2723;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+#order_form .description-field {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#order_form button[type="submit"] {
+  display: block;
+  margin: 5px auto;
+  background-color: #713b67;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  padding: 7px 50px;
+  font-family: Arial,sans-serif;
+  font-size: 16px;
+   font-weight: bold;
+}
+
+#order_form button[type="submit"]:hover {
+  background-color: #51264a;
+}
+#traditional_food img,
+#drinks img {
+    transition: transform 0.3s ease;
+}
+
+#traditional_food img:hover,
+#drinks img:hover {
+    transform: scale(1.05);
+}
+
+/* کادر اصلی جدول قیمت */
+#menu .menu-field {
+    border: 2px solid #713b67;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(62, 39, 35, 0.2);
+}
+
+/* عنوان جدول */
+#menu .menu-field legend {
+    background-color: #713b67;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 4px 20px;
+    border-radius: 8px;
+}
+
+/* خود جدول */
+#menu table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: #fff8e7;
+}
+
+/* عنوان ستون‌ها */
+#menu th {
+    background-color: #713b67;
+    color: white;
+    padding: 12px;
+}
+
+/* خطوط بین خانه‌های جدول */
+#menu th,
+#menu td {
+    border: 1px solid #713b67;
+    padding: 12px;
+}
+#menu tbody tr:hover {
+    background-color: #e6d5e3;
+}
+
+#traditional_food article h3,
+#drinks article h3 {
+    background-color: #713b67;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 8px;
+    display: inline-block;
+    font-size: 18px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+#order_steps legend {
+    padding: 0;
+    border: none;
+}
+
+#order_steps legend span {
+    display: inline-block;
+    background-color: #713b67;
+    color: white;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 12px;
+   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+
+#order_steps fieldset {
+    border-radius: 15px;
+}
+
+#order_steps ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#order_steps li {
+    width: 45%;
+}
+#traditional_food article .food_info h3 {
+    display: inline-block;
+    background-color: #713b67;
+    color: white;
+    padding: 5px 18px;
+    border-radius: 10px;
+    margin-top: 0;
+    position: absolute;
+    top: -18px;
+    right: 20px;
+}
+
+#drinks article .drink_info h3 {
+    position: absolute;
+    top: -18px;
+    right: 20px;
+    background-color: #713b67;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 5px 18px;
+    border-radius: 10px;
+    margin-top: 3px;
+    margin-bottom: 5px;
+}
+
+#argawan_footer {
+    width: 100%;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #713b67;
+    color: white;
+    text-align: center;
+}
+#argawan_footer h2 {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#argawan_footer h3,
+#argawan_footer p,
+#argawan_footer a {
+    color: white;
+}
+
+/* حذف زیرخط لینک‌ها */
+#argawan_footer a {
+    text-decoration: none;
+}
+#argawan_footer .footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 10px 40px;
+    direction: rtl;
+}
+
+/* تنظیم ستون‌ها */
+#argawan_footer .footer-column {
+    flex: 1;
+    text-align: right;
+}
+
+/* عنوان اصلی رستوران */
+#argawan_footer .footer-column h2 {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+/* عنوان ستون‌ها */
+#argawan_footer .footer-column h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* لینک‌ها */
+#argawan_footer .footer-column a {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* خط جداکننده و کپی‌رایت */
+#argawan_footer .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #d6a15d;
+    padding-top: 15px;
+    margin-top: 25px;
+}
+
+#argawan_footer .footer-bottom p {
+    margin: 0;
+    color: white;
+}
+
